@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/IplDashboard_ReactProject/static/css/main.17fa137b.css",
+    "main.js": "/IplDashboard_ReactProject/static/js/main.9ddf637a.js",
+    "static/js/453.2faac9b0.chunk.js": "/IplDashboard_ReactProject/static/js/453.2faac9b0.chunk.js",
+    "static/media/ipl.webp": "/IplDashboard_ReactProject/static/media/ipl.1421691f1cf661c21366.webp",
+    "static/media/bcci.avif": "/IplDashboard_ReactProject/static/media/bcci.f7069f7821fd124f313a.avif",
+    "index.html": "/IplDashboard_ReactProject/index.html",
+    "main.17fa137b.css.map": "/IplDashboard_ReactProject/static/css/main.17fa137b.css.map",
+    "main.9ddf637a.js.map": "/IplDashboard_ReactProject/static/js/main.9ddf637a.js.map",
+    "453.2faac9b0.chunk.js.map": "/IplDashboard_ReactProject/static/js/453.2faac9b0.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.17fa137b.css",
+    "static/js/main.9ddf637a.js"
+  ]
+}
